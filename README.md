@@ -23,6 +23,8 @@ The objective of this project is to segment shopping mall customers into differe
 **Mall Customer Segmentation Dataset**
 
 https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python
+> **Note:** The dataset is not included in this repository. Please download it from Kaggle using the above link.
+
 
 ---
 
